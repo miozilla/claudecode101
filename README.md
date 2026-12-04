@@ -2,14 +2,14 @@
 claude101 : | ClaudeCode101 | Claude Code, AI Coding Agent, Agentic Loop, Explore, Plan Code Commit |
 
 ## Objectives
-- Install and set up Claude Code in the terminal, VS Code, JetBrains, Claude Desktop, or on the web
-- Write effective prompts using manual mode, accept edits, auto mode, and Plan Mode
-- Follow the Explore → Plan → Code → Commit workflow for any feature or task
-- Manage your context window with /compact, /clear, and /context to stay productive
-- Create and maintain a CLAUDE.md file to give Claude persistent project memory
-- Build custom subagents to delegate tasks and keep your main context clean
-- Connect external tools and data sources using MCP servers
-- Write hooks for deterministic control over formatting, command blocking, and notifications
+- Install & set up Claude Code in the terminal, VS Code, JetBrains, Claude Desktop, or on the web
+- Write effective prompts using manual mode, accept edits, auto mode, & Plan Mode
+- Follow Explore → Plan → Code → Commit workflow for any feature or task
+- Manage context window with /compact, /clear, and /context to stay productive
+- Create & maintain a CLAUDE.md file to give Claude persistent project memory
+- Build custom subagents to delegate tasks & keep your main context clean
+- Connect external tools & data sources using MCP servers
+- Write hooks for deterministic control over formatting, command blocking & notifications
 
 
 ## Claude Code 101
