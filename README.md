@@ -1,5 +1,5 @@
 # claudecode101
-claude101 : | ClaudeCode101 | Claude Code, AI Coding Agent, Agentic Loop, Explore, Plan Code Commit |
+claude101 : | ClaudeCode101 | Claude Code, AI Coding Agent, Agentic Loop, Explore, Plan, Code, Commit |
 
 ## Objectives
 - Install & set up Claude Code in the terminal, VS Code, JetBrains, Claude Desktop, or on the web
